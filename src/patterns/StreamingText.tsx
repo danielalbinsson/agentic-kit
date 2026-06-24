@@ -42,11 +42,6 @@ export function StreamingTextDemo() {
     }
   }, [running])
 
-  const replay = () => {
-    setText('')
-    setRunning(true)
-  }
-
   return (
     <div className="demo-root">
       <p
@@ -57,13 +52,6 @@ export function StreamingTextDemo() {
         {text}
         <span className="demo-caret" aria-hidden />
       </p>
-      <button
-        onClick={replay}
-        disabled={running}
-        className="btn-outline mt-4"
-      >
-        {running ? 'streaming…' : 'replay'}
-      </button>
     </div>
   )
 }

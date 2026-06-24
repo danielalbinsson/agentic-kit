@@ -16,7 +16,7 @@ export function Footer() {
         <p className="font-mono text-xs tracking-[0.08em] text-body-mid">
           MIT licensed ·{' '}
           <a
-            href="https://github.com"
+            href="https://github.com/danielalbinsson/agentic-kit"
             target="_blank"
             rel="noreferrer"
             className="text-body hover:text-ink transition-colors"

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { DemoCheck, DemoMagnifyingGlass } from './icons/demo-icons'
 
 type Phase = 'idle' | 'calling' | 'done'
@@ -6,12 +6,12 @@ type Phase = 'idle' | 'calling' | 'done'
 const STATUS_LABEL = { idle: 'Idle', calling: 'Running', done: 'Complete' } as const
 
 export function ToolCallDemo() {
-  const [phase, setPhase] = useState<Phase>('idle')
+  const [phase, setPhase] = useState<Phase>('calling')
 
-  const run = () => {
-    setPhase('calling')
-    setTimeout(() => setPhase('done'), 1400)
-  }
+  useEffect(() => {
+    const id = setTimeout(() => setPhase('done'), 1400)
+    return () => clearTimeout(id)
+  }, [])
 
   return (
     <div className="demo-root demo-root--narrow">
@@ -50,18 +50,6 @@ export function ToolCallDemo() {
           </div>
         </div>
       </div>
-      <button
-        type="button"
-        onClick={run}
-        disabled={phase === 'calling'}
-        className="btn-outline mt-4"
-      >
-        {phase === 'idle'
-          ? 'run tool call'
-          : phase === 'calling'
-            ? 'running…'
-            : 'run again'}
-      </button>
     </div>
   )
 }

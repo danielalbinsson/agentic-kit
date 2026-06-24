@@ -71,7 +71,7 @@ export function ContextPanelDemo() {
           aria-expanded={open}
           aria-controls="context-panel-demo"
         >
-          {open ? 'Hide context' : 'What does the agent know?'}
+          {open ? 'Hide context' : 'Show context'}
         </button>
       </div>
 
@@ -202,7 +202,7 @@ export function ContextPanel() {
           aria-expanded={open}
           aria-controls="context-panel"
         >
-          {open ? 'Hide context' : 'What does the agent know?'}
+          {open ? 'Hide context' : 'Show context'}
         </button>
       </div>
       <aside

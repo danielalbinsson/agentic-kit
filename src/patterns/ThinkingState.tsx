@@ -61,9 +61,6 @@ export function ThinkingStateDemo() {
           )}
         </div>
       </div>
-      <button onClick={() => setStep(0)} className="btn-outline mt-4">
-        replay
-      </button>
     </div>
   )
 }

@@ -98,7 +98,7 @@ export function ActionConfirmDemo() {
               : 'Cancelled — nothing changed'}
           </span>
           <button type="button" onClick={reset} className="btn-outline">
-            reset
+            {status === 'approved' ? 'Undo' : 'Reset'}
           </button>
         </div>
       </div>
@@ -172,6 +172,10 @@ export function ActionConfirm() {
   const [status, setStatus] = useState('pending')
   const [expanded, setExpanded] = useState(false)
   const phase = status === 'pending' ? 'pending' : 'resolved'
+  const reset = () => {
+    setStatus('pending')
+    setExpanded(false)
+  }
 
   return (
     <div
@@ -218,6 +222,9 @@ export function ActionConfirm() {
           <OutcomeIcon approved={status === 'approved'} />
           {status === 'approved' ? 'Done — 3 files deleted' : 'Cancelled — nothing changed'}
         </span>
+        <button type="button" className="btn-undo" onClick={reset}>
+          {status === 'approved' ? 'Undo' : 'Reset'}
+        </button>
       </div>
     </div>
   )
@@ -279,16 +286,16 @@ export function ActionConfirm() {
   display: flex; align-items: center;
   animation: fade-in 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
-.btn-approve, .btn-reject {
+.btn-approve, .btn-reject, .btn-undo {
   padding: 4px 12px; font-size: 14px; border-radius: 9999px; cursor: pointer;
 }
 .btn-approve {
   border: 1px solid #fff; background: #fff; color: #0a0a0a;
 }
-.btn-reject {
+.btn-reject, .btn-undo {
   border: 1px solid rgba(255,255,255,0.25); background: transparent; color: #fff;
 }
-.btn-approve:active, .btn-reject:active { transform: scale(0.98); }
+.btn-approve:active, .btn-reject:active, .btn-undo:active { transform: scale(0.98); }
 .outcome-icon {
   display: inline-flex; margin-right: 6px; vertical-align: middle;
   animation: icon-in 320ms cubic-bezier(0.22, 1, 0.36, 1);

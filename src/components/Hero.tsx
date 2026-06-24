@@ -9,8 +9,8 @@ export function Hero() {
         The interface patterns that make agents feel trustworthy.
       </h1>
       <p className="mt-6 max-w-2xl text-lg leading-7 text-body">
-        A playground of copy-paste React components for the moments unique to
-        agent experiences — streaming, reasoning, confirming, and reporting
+        Copy-paste React components for the interaction patterns unique to
+        agent experiences — streaming, reasoning, confirming, reporting
         progress. Play with each one, then take the code.
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">

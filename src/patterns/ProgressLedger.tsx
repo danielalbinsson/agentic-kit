@@ -89,17 +89,6 @@ export function ProgressLedgerDemo() {
           )
         })}
       </ol>
-      <button
-        type="button"
-        onClick={() => {
-          setDone(0)
-          prevDone.current = 0
-          setJustCompleted(null)
-        }}
-        className="btn-outline mt-3"
-      >
-        replay
-      </button>
     </div>
   )
 }
@@ -246,7 +235,7 @@ export function ProgressLedger() {
     opacity 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .label[data-complete='true'] {
-  color: #90949b; text-decoration: line-through; opacity: 0.7;
+  color: #90949b;
 }
 @keyframes ring-pulse {
   0%, 100% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.35); }

@@ -16,4 +16,6 @@ export interface Pattern {
   /** matching spec on agentic-ux.com */
   specName: string
   specUrl: string
+  /** show a Replay control below the demo (remounts it to re-run) */
+  replayable?: boolean
 }

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { Pattern } from '../lib/types'
 import { CodeBlock } from './CodeBlock'
 
@@ -12,6 +13,7 @@ const ICON_PATTERNS = new Set([
 export function PatternCard({ pattern }: { pattern: Pattern }) {
   const { id, title, tagline, description, Demo, code, specName, specUrl } =
     pattern
+  const [runKey, setRunKey] = useState(0)
 
   return (
     <section
@@ -24,9 +26,23 @@ export function PatternCard({ pattern }: { pattern: Pattern }) {
         <p className="mt-3 text-sm leading-5 text-body">{description}</p>
       </header>
 
-      <div className="mb-5 flex-1 rounded-sm border border-hairline bg-canvas-mid p-4 sm:p-5">
-        <Demo />
+      <div className="flex-1 rounded-sm border border-hairline bg-canvas-mid p-4 sm:p-5">
+        <Demo key={runKey} />
       </div>
+
+      {pattern.replayable ? (
+        <div className="mt-3 mb-5">
+          <button
+            type="button"
+            onClick={() => setRunKey((k) => k + 1)}
+            className="btn-outline"
+          >
+            replay
+          </button>
+        </div>
+      ) : (
+        <div className="mb-5" />
+      )}
 
       <CodeBlock code={code} />
 
