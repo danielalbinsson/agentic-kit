@@ -137,7 +137,7 @@ export function StreamingText() {
   margin-left: 1px;
   vertical-align: text-bottom;
   border-radius: 1px;
-  background: #c4b5fd;
+  background: #fcbf3f;
   opacity: 1;
   transition: opacity 150ms cubic-bezier(0.22, 1, 0.36, 1);
 }

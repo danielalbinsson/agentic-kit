@@ -135,10 +135,10 @@ export function ToolCall() {
   position: relative;
 }
 .tool-head--done { border-bottom: 1px solid #212327; }
-.tool-name-wrap { display: inline-flex; align-items: center; gap: 6px; color: #c4b5fd; }
+.tool-name-wrap { display: inline-flex; align-items: center; gap: 6px; color: #fcbf3f; }
 .tool-name {
   font-family: ui-monospace, monospace; font-size: 13px;
-  letter-spacing: 0.08em; color: #c4b5fd;
+  letter-spacing: 0.08em; color: #fcbf3f;
 }
 .tool-indicator { position: relative; width: 16px; height: 16px; flex-shrink: 0; }
 .tool-indicator > span {
@@ -148,7 +148,7 @@ export function ToolCall() {
 }
 .spinner {
   width: 13px; height: 13px; border-radius: 50%;
-  border: 2px solid #363a3f; border-top-color: #7c3aed;
+  border: 2px solid #363a3f; border-top-color: #e8740a;
   animation: spin 0.7s linear infinite;
 }
 .check { opacity: 0; transform: scale(0.85); color: #dadbdf; }

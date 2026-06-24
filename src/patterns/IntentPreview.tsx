@@ -81,7 +81,7 @@ export function IntentPreview() {
               key={step}
               style={{ display: 'flex', gap: 10, padding: '4px 0', fontSize: 14 }}
             >
-              <span style={{ color: '#c4b5fd', fontFamily: 'monospace', fontSize: 12 }}>
+              <span style={{ color: '#fcbf3f', fontFamily: 'monospace', fontSize: 12 }}>
                 {i + 1}
               </span>
               <span style={{ color: '#dadbdf' }}>{step}</span>

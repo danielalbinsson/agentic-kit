@@ -131,13 +131,13 @@ export function ThinkingState() {
 .dots { display: inline-flex; gap: 4px; align-items: center; }
 .dot {
   width: 6px; height: 6px; border-radius: 50%;
-  background: #7c3aed;
+  background: #e8740a;
   animation: dot-wave 600ms cubic-bezier(0.4, 0, 0.2, 1) infinite;
   animation-delay: calc(var(--i, 0) * 140ms);
 }
 .label-wrap { min-height: 20px; }
 .label {
-  font-size: 14px; color: #c4b5fd;
+  font-size: 14px; color: #fcbf3f;
   animation: label-in 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .reasoning {

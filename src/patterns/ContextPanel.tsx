@@ -267,14 +267,14 @@ export function ContextPanel() {
   border-radius: 9999px; background: transparent; color: #dadbdf;
   cursor: pointer;
 }
-.context-close:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 2px; }
+.context-close:focus-visible { outline: 2px solid #fcbf3f; outline-offset: 2px; }
 .context-title {
   margin-top: 24px;
   display: flex; align-items: center; gap: 8px;
   font-family: ui-monospace, monospace; font-size: 14px;
   letter-spacing: 0.1em; text-transform: uppercase; color: #fff;
 }
-.context-title svg { color: #c4b5fd; flex-shrink: 0; }
+.context-title svg { color: #fcbf3f; flex-shrink: 0; }
 .context-row {
   margin-bottom: 12px; opacity: 0; transform: translateX(8px);
   transition: opacity 150ms cubic-bezier(0.22, 1, 0.36, 1),

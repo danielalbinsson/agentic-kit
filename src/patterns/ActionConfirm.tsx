@@ -242,19 +242,18 @@ export function ActionConfirm() {
 }
 .action-card[data-status='pending'] {
   background: #1a1c20;
-  border-left: 2px solid #7c3aed;
 }
 .intent { margin: 0; font-size: 14px; line-height: 1.4; color: #90949b; }
 .intent strong { color: #fff; font-weight: 400; }
 .disclosure-trigger {
   margin-top: 8px; padding: 0; border: none; background: none;
-  font-size: 14px; color: #c4b5fd; cursor: pointer;
+  font-size: 14px; color: #fcbf3f; cursor: pointer;
   display: inline-flex; align-items: center;
 }
 .disclosure-trigger:focus-visible {
-  outline: 2px solid #c4b5fd; outline-offset: 2px;
+  outline: 2px solid #fcbf3f; outline-offset: 2px;
 }
-.chevron { display: inline-flex; margin-right: 4px; color: #c4b5fd;
+.chevron { display: inline-flex; margin-right: 4px; color: #fcbf3f;
   transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1); }
 .chevron[data-open='true'] { transform: rotate(90deg); }
 .file-item { display: inline-flex; align-items: center; gap: 6px; color: #90949b; }

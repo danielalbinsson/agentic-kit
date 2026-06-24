@@ -202,7 +202,7 @@ export function ProgressLedger() {
 }
 .ledger::after {
   content: ''; position: absolute; left: 19px; top: 20px; width: 1px;
-  height: var(--progress, 0%); background: #7c3aed;
+  height: var(--progress, 0%); background: #e8740a;
   transition: height 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .ledger li {
@@ -218,9 +218,9 @@ export function ProgressLedger() {
   transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1),
     transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
 }
-.bullet-active { color: #7c3aed; display: flex; }
+.bullet-active { color: #e8740a; display: flex; }
 .ledger li[data-state='active'] .bullet {
-  box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.4);
+  box-shadow: 0 0 0 0 rgba(232, 116, 10, 0.4);
   animation: ring-pulse 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 .bullet[data-complete='true'] {
@@ -238,8 +238,8 @@ export function ProgressLedger() {
   color: #90949b;
 }
 @keyframes ring-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.35); }
-  50% { box-shadow: 0 0 0 4px rgba(124, 58, 237, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(232, 116, 10, 0.35); }
+  50% { box-shadow: 0 0 0 4px rgba(232, 116, 10, 0); }
 }
 @keyframes bullet-pop {
   from { transform: scale(0.8); }
@@ -250,7 +250,7 @@ export function ProgressLedger() {
     transition: none; animation: none;
   }
   .ledger li[data-state='active'] .bullet {
-    box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.35);
+    box-shadow: 0 0 0 2px rgba(232, 116, 10, 0.35);
   }
 }
 */
