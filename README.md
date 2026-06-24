@@ -3,7 +3,7 @@
 [![CI](https://github.com/danielalbinsson/agentic-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/danielalbinsson/agentic-kit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Live demo:** [agentic-kit.dev](https://agentic-kit.dev)
+[agentic-kit.dev](https://agentic-kit.dev)
 
 ![agentic-kit playground](docs/preview.png)
 
